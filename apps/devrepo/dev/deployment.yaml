@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
       - name: devrepo
-        image: us-central1-docker.pkg.dev/central-pipeline-515411/poc-repo/devrepo:df9abfa930892b8e3cbce52364183b78f350ff00
+        image: us-central1-docker.pkg.dev/central-pipeline-515411/poc-repo/devrepo:649db07c2f77840dadd97fcb4ffe5d8c3b7c7380
         ports:
         - containerPort: 80
         resources:
